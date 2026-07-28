@@ -17,7 +17,7 @@ url = "https://aicafe.hcl.com/AICafeService/api/v1/subscription/openai/deploymen
 
 headers = {
     "Content-Type": "application/json",
-    "api-key": "08c1951e-09bb-4cb7-9224-c6c8d21446fe"
+    "api-key": st.secrets["API_KEY"]
 }
 
 # domain check using API
